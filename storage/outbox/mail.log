@@ -1,0 +1,32 @@
+[2026-12-17 20:45:25] To: feat_teacher1797511522@tcc.edu
+Subject: Password reset — QR Attendance System
+Note: SMTP is not configured (.env SMTP_HOST empty)
+Hi Teacher,
+
+A password reset was requested for your teacher account.
+Reset link (valid 120 minutes, single use):
+http://localhost/tracking/frontend/reset-password.html?token=14bd852ed828fc99f063b6fd075e7ab34bfefaf614a0e9e0bb0832810b40ed27
+
+If you did not request this, ignore this email — your password stays active.
+
+
+[2026-12-17 20:45:25] To: feat_teacher1797511522@tcc.edu
+Subject: Your password was changed — QR Attendance System
+Note: SMTP is not configured (.env SMTP_HOST empty)
+Hi Teacher,
+
+Your password was changed on Dec 17, 2026 8:45 PM. If this was not you, contact the administration office immediately.
+
+
+[2026-12-17 20:45:25] To: feat_teacher1797511522@tcc.edu
+Subject: Password reset — QR Attendance System
+Note: SMTP is not configured (.env SMTP_HOST empty)
+Hi Teacher,
+
+A password reset was requested for your teacher account.
+Reset link (valid 120 minutes, single use):
+http://localhost/tracking/frontend/reset-password.html?token=60e32a654c71a2bd2be5f961a4afb770731eace469c0292101ea10f1963d19fa
+
+If you did not request this, ignore this email — your password stays active.
+
+
