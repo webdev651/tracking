@@ -1,0 +1,27 @@
+/* login.css */
+body {
+    background: radial-gradient(circle at 10% 20%, rgb(239, 246, 255) 0%, rgb(219, 234, 254) 90%);
+}
+
+.card {
+    max-width: 450px;
+    margin: auto;
+    padding: 2rem !important;
+}
+
+.card-title {
+    font-weight: 800;
+    font-size: 1.75rem;
+    color: var(--primary);
+}
+
+.input-group-text {
+    background: transparent;
+    border: none;
+}
+
+.btn-link {
+    color: var(--secondary);
+    text-decoration: none;
+    font-weight: 600;
+}
